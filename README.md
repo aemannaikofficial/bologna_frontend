@@ -1,16 +1,38 @@
-# React + Vite
+# Bologna Admission Portal - React Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, dynamic student admissions frontend application built using **React 18** and **Vite**. The portal features a beautiful interactive student application form, real-time input validation, and a comprehensive, feature-rich admin dashboard to manage admissions.
 
-Currently, two official plugins are available:
+## ✨ Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Interactive Applicant Portal:** Responsive registration form with dynamic dropdowns mapped directly from the backend settings.
+- **File Upload Integration:** Instant passport, transcript, and CV uploads to the persistent server storage.
+- **Rich Admin Dashboard:** Fully realized administrative console featuring:
+  - Real-time application filtering, search, and status updates (Pending, Reviewed, Accepted, Rejected).
+  - Clean modular detail drawers showcasing applicant documents and academic history.
+  - Interactive charts and statistic cards tracking enrollment progress.
+  - Dynamic program option customizer (manage Departments, Intakes, and Programs).
+- **Session Management:** Secure admin login state preserved using React Context and token persistence.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Core:** React 18 (Hooks, Context API)
+- **Build System:** Vite (Hot Module Replacement)
+- **Routing:** React Router v6
+- **Icons:** SVG-based interactive dashboards
 
-## Expanding the ESLint configuration
+## ⚙️ Installation & Development
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Install Dependencies:**
+   ```bash
+   npm install
+   ```
+
+2. **Run Dev Server:**
+   ```bash
+   npm run dev
+   ```
+
+3. **Production Build:**
+   ```bash
+   npm run build
+   ```
